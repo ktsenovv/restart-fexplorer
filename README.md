@@ -5,9 +5,9 @@
 
 <h1>:page_facing_up: Description <a href="#-restart-fexplorer" title="Go to Navigation">[↑]</a></h1>
 
-* This is a portable application for windows, which allows you to restart File Explorer with just one click.
+* A lightweight, portable Windows utility that allows you to restart Windows File Explorer with a single click.
 
-* After restart of the File Explorer, application returns you to the directory where it is located.
+* After restarting File Explorer, the application automatically opens the directory where it is located.
 
 <br />
 
